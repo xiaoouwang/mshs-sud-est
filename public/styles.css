@@ -99,7 +99,8 @@ a:hover {
 }
 
 .logo-mshs {
-  height: 64px;
+  height: 72px;
+  max-width: min(520px, 100%);
 }
 
 .logo-hn {
@@ -348,8 +349,12 @@ a:hover {
     display: none;
   }
 
+  .logos {
+    flex-wrap: wrap;
+  }
+
   .logo-mshs {
-    height: 48px;
+    height: 46px;
   }
 
   .logo-hn {
