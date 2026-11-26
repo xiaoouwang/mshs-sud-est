@@ -31,11 +31,13 @@ Si le projet porte un autre nom, le site sera disponible à `https://mshs-sud-es
 | Projet | Thème | Adresse |
 | --- | --- | --- |
 | Dialogues sur le théâtre | Archives | https://xiaoouwang.github.io/theatre_rabanel/ |
-| Heurist — Correspondances de l’Ubaye | Données | https://xiaoouwang.github.io/correspondances_flow_map_v2_overview.html |
-| Incognito | Confidentialité | https://xiaoouwang.github.io/Incognito/ |
+| Heurist — Correspondances de l’Ubaye | Données | https://heurist.huma-num.fr/test_xiaoou_arnaud/web/54/48 |
+| Incognito | Confidentialité | https://mshs-sud-est.gitpages.huma-num.fr/incognito/ |
 | Multimodal LSL Explorer | Visualisation | https://xiaoouwang.github.io/LSLDisplayer/ |
 | PDF Splitter | Documents | https://xiaoouwang.github.io/pdfsplitter/ |
-| Albert OCR | Documents | https://xiaoouwang.github.io/albert_pdf_ocr/ |
-| Albert Speech-to-text | Audio | https://xiaoouwang.github.io/albert-speech2text/ |
+| Albert OCR | Documents | https://mshs-sud-est.gitpages.huma-num.fr/albert-ocr/ |
+| OCRrecto | Documents | https://mshs-sud-est.gitpages.huma-num.fr/ocrrecto/ |
+| Albert Translate | Traduction | https://mshs-sud-est.gitpages.huma-num.fr/albert-translate/ |
+| Albert Speech-to-text | Audio | https://mshs-sud-est.gitpages.huma-num.fr/albert-speech2text/ |
 
 Pour en ajouter un : une carte dans `public/index.html` (`data-theme` égal à l’un des filtres), une vignette dans `public/img/`, et si besoin un bouton de filtre.
