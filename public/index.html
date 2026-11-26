@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vitrine des projets numériques — MSHS Sud-Est</title>
+  <meta name="description" content="Vitrine des projets numériques développés à la Maison des Sciences Humaines et Sociales Sud-Est." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e2340'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%23f3efe7'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,520;8..60,650&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#projets">Aller aux projets</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="logos">
+        <a href="https://mshs.univ-cotedazur.fr/" target="_blank" rel="noopener noreferrer" aria-label="MSHS Sud-Est">
+          <img class="logo logo-mshs" src="img/logo-mshs.png" alt="" />
+        </a>
+        <a href="https://www.huma-num.fr/" target="_blank" rel="noopener noreferrer" aria-label="Huma-Num">
+          <img class="logo logo-hn" src="img/logo-huma-num.png" alt="" />
+        </a>
+      </div>
+      <p class="header-label">Humanités numériques</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">MSHS Sud-Est</p>
+        <h1>Vitrine des projets numériques</h1>
+        <p class="lede">
+          Projets conçus à la <a href="https://mshs.univ-cotedazur.fr/" target="_blank" rel="noopener noreferrer">Maison des Sciences Humaines et Sociales Sud-Est</a> pour accompagner les laboratoires&nbsp;: archives, anonymisation, bases de données, signaux, OCR et transcription. Chaque projet s’ouvre dans le navigateur.
+        </p>
+      </div>
+    </section>
+
+    <section class="catalog" id="projets" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <div class="catalog-bar">
+          <h2 id="catalog-title" class="catalog-title">Les projets</h2>
+          <div class="filters" role="toolbar" aria-label="Filtrer par thème">
+            <button type="button" class="filter is-active" data-filter="tous" aria-pressed="true">Tous</button>
+            <button type="button" class="filter" data-filter="archives" aria-pressed="false">Archives</button>
+            <button type="button" class="filter" data-filter="donnees" aria-pressed="false">Données</button>
+            <button type="button" class="filter" data-filter="confidentialite" aria-pressed="false">Confidentialité</button>
+            <button type="button" class="filter" data-filter="visualisation" aria-pressed="false">Visualisation</button>
+            <button type="button" class="filter" data-filter="documents" aria-pressed="false">Documents</button>
+            <button type="button" class="filter" data-filter="audio" aria-pressed="false">Audio</button>
+          </div>
+        </div>
+
+        <p class="empty" hidden>Aucun projet dans cette catégorie.</p>
+
+        <div class="grid">
+          <article class="card" data-theme="archives">
+            <a class="card-media card-media--center" href="https://xiaoouwang.github.io/theatre_rabanel/" target="_blank" rel="noopener noreferrer" aria-label="Aperçu de Dialogues sur le théâtre">
+              <img src="img/theatre.jpg" alt="Page d’accueil du livre sonore Dialogues sur le théâtre" width="1400" height="900" />
+            </a>
+            <div class="card-body">
+              <p class="tags">Théâtre · RAG · Archives</p>
+              <h3><a href="https://xiaoouwang.github.io/theatre_rabanel/" target="_blank" rel="noopener noreferrer">Dialogues sur le théâtre</a></h3>
+              <p class="subtitle">Livre sonore interactif, avec questions-réponses sur les archives</p>
+              <p>Exploration des archives théâtrales de la BnF par l’écoute guidée et un système de questions-réponses appuyé sur les documents.</p>
+              <a class="open" href="https://xiaoouwang.github.io/theatre_rabanel/" target="_blank" rel="noopener noreferrer">Ouvrir le projet</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="donnees">
+            <a class="card-media card-media--banner" href="https://xiaoouwang.github.io/correspondances_flow_map_v2_overview.html" target="_blank" rel="noopener noreferrer" aria-label="Aperçu des Correspondances de l’Ubaye">
+              <img src="img/heurist.jpg" alt="Bannière Correspondances de l’Ubaye : lettres, trajectoires et liens familiaux" width="1600" height="533" />
+            </a>
+            <div class="card-body">
+              <p class="tags">Correspondances · Heurist · Données</p>
+              <h3><a href="https://xiaoouwang.github.io/correspondances_flow_map_v2_overview.html" target="_blank" rel="noopener noreferrer">Heurist</a></h3>
+              <p class="subtitle">Correspondances de l’Ubaye, structurées pour être explorées</p>
+              <p>Lettres, personnes, lieux et fonds reliés dans une base Heurist. La même structuration alimente la recherche, la carte et la chronologie.</p>
+              <a class="open" href="https://xiaoouwang.github.io/correspondances_flow_map_v2_overview.html" target="_blank" rel="noopener noreferrer">Ouvrir le projet</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="confidentialite">
+            <a class="card-media" href="https://xiaoouwang.github.io/Incognito/" target="_blank" rel="noopener noreferrer" aria-label="Aperçu d’Incognito">
+              <img src="img/incognito.jpg" alt="Page d’accueil de l’outil d’anonymisation Incognito" width="1400" height="900" />
+            </a>
+            <div class="card-body">
+              <p class="tags">Confidentialité · Anonymisation · Science ouverte</p>
+              <h3><a href="https://xiaoouwang.github.io/Incognito/" target="_blank" rel="noopener noreferrer">Incognito</a></h3>
+              <p class="subtitle">Anonymisation de textes, dans le navigateur</p>
+              <p>Détection des entités nommées, relecture des occurrences et export d’un rapport d’audit. Le texte ne quitte pas la machine.</p>
+              <a class="open" href="https://xiaoouwang.github.io/Incognito/" target="_blank" rel="noopener noreferrer">Ouvrir le projet</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="visualisation">
+            <a class="card-media" href="https://xiaoouwang.github.io/LSLDisplayer/" target="_blank" rel="noopener noreferrer" aria-label="Aperçu de Multimodal LSL Explorer">
+              <img src="img/lsl.jpg" alt="Frise synchronisée de signaux dans Multimodal LSL Explorer" width="1400" height="900" />
+            </a>
+            <div class="card-body">
+              <p class="tags">Psychologie · Multimodal · Visualisation</p>
+              <h3><a href="https://xiaoouwang.github.io/LSLDisplayer/" target="_blank" rel="noopener noreferrer">Multimodal LSL Explorer</a></h3>
+              <p class="subtitle">Signaux psycho-comportementaux sur une même frise</p>
+              <p>Souris, clavier, audio, vidéo, oculométrie, mouvement et EEG enregistrés avec <a href="https://labstreaminglayer.org/" target="_blank" rel="noopener noreferrer">Lab Streaming Layer</a>, affichés de façon synchronisée.</p>
+              <a class="open" href="https://xiaoouwang.github.io/LSLDisplayer/" target="_blank" rel="noopener noreferrer">Ouvrir le projet</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="documents">
+            <a class="card-media" href="https://xiaoouwang.github.io/pdfsplitter/" target="_blank" rel="noopener noreferrer" aria-label="Aperçu de PDF Splitter">
+              <img src="img/pdfsplitter.jpg" alt="Interface de découpe de PDF Splitter" width="1400" height="900" />
+            </a>
+            <div class="card-body">
+              <p class="tags">PDF · OCR · Utilitaire</p>
+              <h3><a href="https://xiaoouwang.github.io/pdfsplitter/" target="_blank" rel="noopener noreferrer">PDF Splitter</a></h3>
+              <p class="subtitle">Découper un PDF trop lourd pour un service d’OCR</p>
+              <p>Découpe locale, dans le navigateur, en parties d’une taille maximale. Utile quand un service d’OCR limite le poids des fichiers.</p>
+              <a class="open" href="https://xiaoouwang.github.io/pdfsplitter/" target="_blank" rel="noopener noreferrer">Ouvrir le projet</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="documents">
+            <a class="card-media" href="https://xiaoouwang.github.io/albert_pdf_ocr/" target="_blank" rel="noopener noreferrer" aria-label="Aperçu d’Albert OCR">
+              <img src="img/albert-ocr.jpg" alt="Interface d’Albert OCR, avec zone de dépôt de PDF" width="1400" height="900" />
+            </a>
+            <div class="card-body">
+              <p class="tags">PDF · OCR · Albert</p>
+              <h3><a href="https://xiaoouwang.github.io/albert_pdf_ocr/" target="_blank" rel="noopener noreferrer">Albert OCR</a></h3>
+              <p class="subtitle">PDF scannés vers Markdown, via l’API Albert</p>
+              <p>Un ou plusieurs PDF, ou un dossier entier. Export en Markdown, ZIP ou JSON. La clé API reste dans le navigateur.</p>
+              <a class="open" href="https://xiaoouwang.github.io/albert_pdf_ocr/" target="_blank" rel="noopener noreferrer">Ouvrir le projet</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="audio">
+            <a class="card-media" href="https://xiaoouwang.github.io/albert-speech2text/" target="_blank" rel="noopener noreferrer" aria-label="Aperçu d’Albert Speech-to-text">
+              <img src="img/albert-speech2text.jpg" alt="Interface de relecture de transcription d’Albert Speech-to-text" width="1400" height="900" />
+            </a>
+            <div class="card-body">
+              <p class="tags">Audio · Transcription · Relecture</p>
+              <h3><a href="https://xiaoouwang.github.io/albert-speech2text/" target="_blank" rel="noopener noreferrer">Albert Speech-to-text</a></h3>
+              <p class="subtitle">Transcription audio en SRT et VTT</p>
+              <p>Relecture, correction et réalignement des sous-titres produits via l’API Albert.</p>
+              <a class="open" href="https://xiaoouwang.github.io/albert-speech2text/" target="_blank" rel="noopener noreferrer">Ouvrir le projet</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">MSHS Sud-Est</p>
+        <p>Unité d’appui et de recherche (UAR 3566)<br />CNRS · Université Côte d’Azur · Université de Corse Pasquale Paoli</p>
+        <p>Pôle universitaire Saint-Jean d’Angély<br />24 avenue des Diables Bleus, 06300 Nice</p>
+      </div>
+      <div>
+        <p>Interfaces réalisées par Xiaoou Wang, ingénieur en humanités numériques.</p>
+        <p><a href="https://mshs.univ-cotedazur.fr/" target="_blank" rel="noopener noreferrer">Site de la MSHS Sud-Est</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
