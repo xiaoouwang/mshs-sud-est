@@ -2,4 +2,4 @@
 .vscode/
 
 # Enregistrements et sources locales, à ne pas publier
-verbatim/
+/verbatim/

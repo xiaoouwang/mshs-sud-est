@@ -4,14 +4,75 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Verbatim — Relire et corriger vos transcriptions d’entretiens</title>
+    <meta
+      name="description"
+      content="Verbatim, de la MSHS Sud-Est, sert à relire une transcription d’entretien en écoutant le passage correspondant, à corriger les répliques et les locuteurs, puis à exporter en JSON, TXT ou SRT. Tout reste dans le navigateur."
+    />
+    <meta name="author" content="Xiaoou Wang, MSHS Sud-Est" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://mshs-sud-est.gitpages.huma-num.fr/verbatim/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="MSHS Sud-Est" />
+    <meta property="og:title" content="Verbatim — Relire et corriger vos transcriptions d’entretiens" />
+    <meta
+      property="og:description"
+      content="Écoutez chaque réplique, corrigez la transcription et les locuteurs, puis exportez en JSON, TXT ou SRT. Aucun fichier n’est envoyé."
+    />
+    <meta property="og:url" content="https://mshs-sud-est.gitpages.huma-num.fr/verbatim/" />
+    <meta property="og:image" content="https://mshs-sud-est.gitpages.huma-num.fr/img/verbatim.jpg" />
+    <meta property="og:image:alt" content="Interface Verbatim, relecture d’une transcription d’entretien" />
+    <meta property="og:image:width" content="1400" />
+    <meta property="og:image:height" content="900" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Verbatim — Relire et corriger vos transcriptions d’entretiens" />
+    <meta
+      name="twitter:description"
+      content="Écoutez chaque réplique, corrigez la transcription et les locuteurs, puis exportez en JSON, TXT ou SRT. Aucun fichier n’est envoyé."
+    />
+    <meta name="twitter:image" content="https://mshs-sud-est.gitpages.huma-num.fr/img/verbatim.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Verbatim",
+        "url": "https://mshs-sud-est.gitpages.huma-num.fr/verbatim/",
+        "image": "https://mshs-sud-est.gitpages.huma-num.fr/img/verbatim.jpg",
+        "inLanguage": "fr",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "isAccessibleForFree": true,
+        "description": "Application pour relire une transcription d’entretien en écoutant le passage correspondant, corriger les répliques et les locuteurs, puis exporter en JSON, TXT ou SRT. Le traitement reste dans le navigateur.",
+        "featureList": [
+          "Lecture du passage audio correspondant à chaque réplique",
+          "Correction du texte et des locuteurs",
+          "Ajout et suppression de répliques",
+          "Export JSON, TXT et SRT",
+          "Traitement local, sans envoi des fichiers"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "MSHS Sud-Est",
+          "url": "https://mshs.univ-cotedazur.fr/"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Xiaoou Wang",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "MSHS Sud-Est"
+          }
+        }
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Outfit:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/verbatim/assets/index-BeJLgAe0.js"></script>
-    <link rel="stylesheet" crossorigin href="/verbatim/assets/index-CI1yxymP.css">
+    <script type="module" crossorigin src="/verbatim/assets/index-B_xJ95JG.js"></script>
+    <link rel="stylesheet" crossorigin href="/verbatim/assets/index-Dc57oJbq.css">
   </head>
   <body>
     <div class="app">
@@ -20,7 +81,7 @@
           <h1 class="mark">Verbatim</h1>
           <p class="lead">Relire et corriger vos transcriptions d’entretiens</p>
         </div>
-        <p class="private">Un exemple est ouvert pour essayer. Glissez votre son et votre SRT pour le remplacer. Rien n’est envoyé.</p>
+        <p class="private">Un exemple est ouvert pour essayer. Glissez un fichier audio et un SRT pour corriger les répliques et les locuteurs, puis exportez en JSON, TXT ou SRT. Rien n’est envoyé.</p>
       </header>
 
       <div class="workspace">
@@ -87,6 +148,13 @@
         </main>
       </div>
     </div>
+    <noscript>
+      <p class="noscript">
+        Verbatim est une application de la MSHS Sud-Est pour relire et corriger une transcription d’entretien :
+        écouter le passage, modifier les répliques et les locuteurs, puis exporter en JSON, TXT ou SRT.
+        Activez JavaScript pour l’utiliser. Aucun fichier n’est envoyé sur un serveur.
+      </p>
+    </noscript>
     <audio id="audio" preload="metadata"></audio>
   </body>
 </html>
