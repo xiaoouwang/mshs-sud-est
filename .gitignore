@@ -1,2 +1,5 @@
 .DS_Store
 .vscode/
+
+# Enregistrements et sources locales, à ne pas publier
+verbatim/
