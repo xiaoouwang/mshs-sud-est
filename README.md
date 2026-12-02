@@ -39,5 +39,6 @@ Si le projet porte un autre nom, le site sera disponible à `https://mshs-sud-es
 | OCRrecto | Documents | https://mshs-sud-est.gitpages.huma-num.fr/ocrrecto/ |
 | Albert Translate | Traduction | https://mshs-sud-est.gitpages.huma-num.fr/albert-translate/ |
 | Albert Speech-to-text | Audio | https://mshs-sud-est.gitpages.huma-num.fr/albert-speech2text/ |
+| Verbatim | Audio | https://mshs-sud-est.gitpages.huma-num.fr/verbatim/ |
 
 Pour en ajouter un : une carte dans `public/index.html` (`data-theme` égal à l’un des filtres), une vignette dans `public/img/`, et si besoin un bouton de filtre.
